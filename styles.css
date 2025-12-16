@@ -1,0 +1,108 @@
+/* Grundlayout */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #279727; /* dunkelgrün wie Casino */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* Casino-Tisch */
+.casino-table {
+    background: radial-gradient(circle at center, #007f3f 0%, #004d26 100%);
+    background-color: #004000; /* dunkelgrün wie Casino */
+    background-image: repeating-linear-gradient(
+        45deg,
+        rgba(0, 0, 0, 0.05) 0,
+        rgba(0, 0, 0, 0.05) 2px,
+        transparent 2px,
+        transparent 4px
+    ); /* Neu: subtiler Samt-Effekt */
+    border: 8px solid #d4af37;
+    border-radius: 50% / 30%;
+    padding: 30px;
+    width: 90%;
+    max-width: 1100px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.7);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* Bereichsaufteilung */
+.dealer-area, .player-area {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+/* Kartenbereich */
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100px;
+    margin-top: 10px;
+}
+.cards img {
+    width: 80px;
+    margin: 0 8px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.cards img:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.6);
+}
+
+/* Buttons */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    background-color: #ffd700;
+    color: #000;
+    font-weight: bold;
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background-color: #ffea00;
+}
+
+input[type=number] {
+    width: 70px;
+    padding: 5px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+}
+
+/* Ergebnisanzeige */
+.results {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Textzentrierung */
+h2 {
+    margin: 0;
+}
